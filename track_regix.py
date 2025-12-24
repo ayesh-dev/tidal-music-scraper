@@ -3,11 +3,16 @@ import base64
 import json
 import time
 import re
+import os
 from urllib.parse import quote
+from dotenv import load_dotenv
+
+# Load environment variables
+load_dotenv()
 
 # -------------------- CONFIG --------------------
-CLIENT_ID = "drXbs9hIKPhodGlt"
-CLIENT_SECRET = "NUB8jAxu4szFRNpKe4o4LgLVuVweNBUK6ziYz5CQZss="
+CLIENT_ID = os.getenv("TIDAL_CLIENT_ID", "replace with your api key")
+CLIENT_SECRET = os.getenv("TIDAL_CLIENT_SECRET", "replace with your api key")
 SEARCH_QUERY = "top tracks"
 COUNTRY_CODE = "US"
 OUTPUT_FILE = "top_tracks.json"

@@ -1,9 +1,14 @@
 import requests
 import json
 import re
+import os
 from urllib.parse import quote_plus
+from dotenv import load_dotenv
 
-API_KEY = "AIzaSyAxoDCbFvZkzF7LXtXPkI3ZHOLULI2g0vk"
+# Load environment variables
+load_dotenv()
+
+API_KEY = os.getenv("YOUTUBE_API_KEY_3", "replace with your api key")
 
 
 def clean_title(title):

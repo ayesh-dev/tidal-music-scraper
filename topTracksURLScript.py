@@ -1,8 +1,13 @@
 import requests
 import json
+import os
 from urllib.parse import quote_plus
+from dotenv import load_dotenv
 
-API_KEY = "AIzaSyCmk6AVj3Rp4JAwhrxWnbLmXv6EXyhK2XA"  # your API key
+# Load environment variables
+load_dotenv()
+
+API_KEY = os.getenv("YOUTUBE_API_KEY_2", "replace with your api key")
 
 
 def get_youtube_url(query):

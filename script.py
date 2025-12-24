@@ -1,8 +1,13 @@
 import requests
 import json
+import os
 from urllib.parse import quote_plus
+from dotenv import load_dotenv
 
-API_KEY = "AIzaSyD68Yxqvc-PNNaCYTjdbekzdFG9QOoYR40"  # <-- apni YouTube API key yahan dal do
+# Load environment variables
+load_dotenv()
+
+API_KEY = os.getenv("YOUTUBE_API_KEY", "replace with your api key")
 
 def get_youtube_url(query):
     """Search YouTube and return first video URL (debug info included)."""
