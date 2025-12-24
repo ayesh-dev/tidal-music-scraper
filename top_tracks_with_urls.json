@@ -1,0 +1,1801 @@
+[
+ {
+    "ID": "118957260",
+    "Title": "Nice To Meet Ya",
+    "Artist": "Niall Horan",
+    "Album": "Nice To Meet Ya",
+    "Duration": "02:39",
+    "Thumbnail": "https://resources.tidal.com/images/8767dc77/1a4b/4d09/a23b/63e201f905f4/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=k7jeYJA9bgY"
+  },
+  {
+    "ID": "123030504",
+    "Title": "All I Want",
+    "Artist": "Olivia Rodrigo, Disney",
+    "Album": "All I Want (From \"High School Musical: The Musical: The Series\")",
+    "Duration": "02:57",
+    "Thumbnail": "https://resources.tidal.com/images/5eaa63c8/6844/4097/ba13/0741c23631b4/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=HqrPJysnCWM"
+  },
+  {
+    "ID": "128814798",
+    "Title": "Piensan",
+    "Artist": "Myke Towers",
+    "Album": "Easy Money Baby",
+    "Duration": "02:53",
+    "Thumbnail": "https://resources.tidal.com/images/2fd94272/fffe/4532/8e51/3629d52bb3fe/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Ro18BjrfFg4"
+  },
+  {
+    "ID": "1326455",
+    "Title": "Alone",
+    "Artist": "Heart",
+    "Album": "Bad Animals",
+    "Duration": "03:39",
+    "Thumbnail": "https://resources.tidal.com/images/6861ec61/d47d/4517/aa51/4407daa978c5/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=1Cw1ng75KP0"
+  },
+  {
+    "ID": "146882430",
+    "Title": "Junge",
+    "Artist": "Die Ärzte",
+    "Album": "Jazz ist anders",
+    "Duration": "03:08",
+    "Thumbnail": "https://resources.tidal.com/images/e1abb5ca/c43d/4324/a20c/1ed7b27d5922/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=-Nm3Of7xTrc"
+  },
+  {
+    "ID": "179999772",
+    "Title": "Amazonia",
+    "Artist": "Gojira",
+    "Album": "Fortitude",
+    "Duration": "05:01",
+    "Thumbnail": "https://resources.tidal.com/images/2cb8968e/5ab8/4ea7/a92d/bbfe10dae3dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=RXK8bUgVm9I"
+  },
+  {
+    "ID": "19941396",
+    "Title": "Heart And Soul",
+    "Artist": "Huey Lewis & The News",
+    "Album": "Sports",
+    "Duration": "04:13",
+    "Thumbnail": "https://resources.tidal.com/images/0c90ae22/bfb2/44c4/a0ff/942bfa950782/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=5U462nA-9HA"
+  },
+  {
+    "ID": "224902859",
+    "Title": "Welcome To The Circus",
+    "Artist": "Five Finger Death Punch",
+    "Album": "AfterLife",
+    "Duration": "04:17",
+    "Thumbnail": "https://resources.tidal.com/images/218a7158/cf95/4460/9597/f2ff48e9322f/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=xD0E_Gj9xMk"
+  },
+  {
+    "ID": "227095354",
+    "Title": "Playing God",
+    "Artist": "Polyphia",
+    "Album": "Playing God",
+    "Duration": "03:26",
+    "Thumbnail": "https://resources.tidal.com/images/bdbc409c/d7a5/494e/83be/a38abddfdb74/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=DSBBEDAGOTc"
+  },
+  {
+    "ID": "30349457",
+    "Title": "Led Zeppelin II - Whole Lotta Love (Remaster)",
+    "Artist": "Led Zeppelin",
+    "Album": "Led Zeppelin II (Deluxe Edition)",
+    "Duration": "05:35",
+    "Thumbnail": "https://resources.tidal.com/images/512d5f9d/989e/46e4/b90e/a632e0476d0f/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=HibBnC6SVk8"
+  },
+  {
+    "ID": "3043932",
+    "Title": "ABC",
+    "Artist": "The Jackson 5",
+    "Album": "The Definitive Collection",
+    "Duration": "02:57",
+    "Thumbnail": "https://resources.tidal.com/images/47726205/01e2/4b6a/a24f/754c87e0fdfc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=ISqzbbZVIiU"
+  },
+  {
+    "ID": "356351",
+    "Title": "Fidelity",
+    "Artist": "Regina Spektor",
+    "Album": "Begin to Hope",
+    "Duration": "03:47",
+    "Thumbnail": "https://resources.tidal.com/images/9ab5cbb2/c72b/4bf8/bd9f/1db54c40c6a4/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=wigqKfLWjvM"
+  },
+  {
+    "ID": "407926627",
+    "Title": "Nights Out",
+    "Artist": "Lamchopz",
+    "Album": "Nights Out",
+    "Duration": "05:43",
+    "Thumbnail": "https://resources.tidal.com/images/3a59998b/3c4d/498d/b8ea/ca4bc2ea931e/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=1myVmc3mNtU"
+  },
+  {
+    "ID": "55130669",
+    "Title": "Eight Days A Week",
+    "Artist": "The Beatles",
+    "Album": "Beatles For Sale (Remastered)",
+    "Duration": "02:44",
+    "Thumbnail": "https://resources.tidal.com/images/b54264a0/3683/4fc1/ba62/06d245c733e9/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=XTfmuDjwQTw"
+  },
+  {
+    "ID": "55163245",
+    "Title": "Misery",
+    "Artist": "The Beatles",
+    "Album": "Please Please Me (Remastered)",
+    "Duration": "01:49",
+    "Thumbnail": "https://resources.tidal.com/images/71c2d51c/e326/4a1b/8534/622b79fc8d29/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=qhbcN3ew9z0"
+  },
+  {
+    "ID": "55163250",
+    "Title": "Please Please Me",
+    "Artist": "The Beatles",
+    "Album": "Please Please Me (Remastered)",
+    "Duration": "02:01",
+    "Thumbnail": "https://resources.tidal.com/images/71c2d51c/e326/4a1b/8534/622b79fc8d29/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=czw8eqepir8"
+  },
+  {
+    "ID": "55163254",
+    "Title": "Do You Want To Know A Secret",
+    "Artist": "The Beatles",
+    "Album": "Please Please Me (Remastered)",
+    "Duration": "01:57",
+    "Thumbnail": "https://resources.tidal.com/images/71c2d51c/e326/4a1b/8534/622b79fc8d29/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=uRQ7ecvU56k"
+  },
+  {
+    "ID": "77701525",
+    "Title": "Silly Love Songs",
+    "Artist": "Paul McCartney, Wings",
+    "Album": "Wings At The Speed Of Sound (Archive Collection)",
+    "Duration": "05:54",
+    "Thumbnail": "https://resources.tidal.com/images/12813e94/fe02/4cc2/8c5c/db5cb45e2d00/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=ap87QgZKTNw"
+  },
+  {
+    "ID": "82544841",
+    "Title": "Bad Things",
+    "Artist": "mgk, Camila Cabello",
+    "Album": "bloom (Deluxe)",
+    "Duration": "03:59",
+    "Thumbnail": "https://resources.tidal.com/images/28e688d3/7323/4bd8/975a/29740a843d54/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=QpbQ4I3Eidg"
+  },
+  {
+    "ID": "99986948",
+    "Title": "My Love",
+    "Artist": "Paul McCartney, Wings",
+    "Album": "Red Rose Speedway (Archive Collection)",
+    "Duration": "04:08",
+    "Thumbnail": "https://resources.tidal.com/images/95ad0d30/a2eb/438e/a1a2/989561f3c03a/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=O-D8ZVEzd9o"
+  },
+  {
+    "ID": "161483070",
+    "Title": "Bluey Theme Tune (Instrument Parade)",
+    "Artist": "Bluey, Joff Bush",
+    "Album": "Bluey the Album (Music from the Original TV Series)",
+    "Duration": "02:13",
+    "Thumbnail": "https://resources.tidal.com/images/63848d38/5b9e/4afc/86c6/90a275344fee/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=JXOTmWl5t3A"
+  },
+  {
+    "ID": "19235868",
+    "Title": "Nie stało się nic",
+    "Artist": "Robert Gawliński",
+    "Album": "Kwiaty jak relikwie",
+    "Duration": "03:06",
+    "Thumbnail": "https://resources.tidal.com/images/7dc41699/c47c/4166/8f58/9fab48c3ec54/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=3Lt-VQp6wWA"
+  },
+  {
+    "ID": "200429973",
+    "Title": "Beleza Pula",
+    "Artist": "Masayoshi Takanaka",
+    "Album": "Brasilian Skies",
+    "Duration": "07:53",
+    "Thumbnail": "https://resources.tidal.com/images/97f9a122/a849/4d94/a395/6a2487ed9192/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=_znPZ7BeEFs"
+  },
+  {
+    "ID": "201270106",
+    "Title": "Top Gaming Tracks, ",
+    "Artist": "Study Fruits Music",
+    "Album": "Study Fruits Mix, Vol. 1",
+    "Duration": "00:31",
+    "Thumbnail": "https://resources.tidal.com/images/38319fde/cf63/4519/b0a8/489adee86dbe/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=CLeZyIID9Bo"
+  },
+  {
+    "ID": "201270107",
+    "Title": "Top Gaming Tracks, ",
+    "Artist": "Study Fruits Music",
+    "Album": "Study Fruits Mix, Vol. 1",
+    "Duration": "00:31",
+    "Thumbnail": "https://resources.tidal.com/images/38319fde/cf63/4519/b0a8/489adee86dbe/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=CLeZyIID9Bo"
+  },
+  {
+    "ID": "201270108",
+    "Title": "Top Gaming Tracks, ",
+    "Artist": "Study Fruits Music",
+    "Album": "Study Fruits Mix, Vol. 1",
+    "Duration": "00:31",
+    "Thumbnail": "https://resources.tidal.com/images/38319fde/cf63/4519/b0a8/489adee86dbe/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=GZuVgWJvSyI"
+  },
+  {
+    "ID": "201270109",
+    "Title": "Top Gaming Tracks, ",
+    "Artist": "Study Fruits Music",
+    "Album": "Study Fruits Mix, Vol. 1",
+    "Duration": "00:31",
+    "Thumbnail": "https://resources.tidal.com/images/38319fde/cf63/4519/b0a8/489adee86dbe/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=CLeZyIID9Bo"
+  },
+  {
+    "ID": "214356159",
+    "Title": "Forgotten",
+    "Artist": "Korn",
+    "Album": "Requiem",
+    "Duration": "03:17",
+    "Thumbnail": "https://resources.tidal.com/images/698b8820/29dd/42ce/9b0e/39207510cdf6/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=hXddkDUwI34"
+  },
+  {
+    "ID": "218874230",
+    "Title": "Kamado Tanjirou no Uta (From \"Demon Slayer: Kimetsu no Yaiba\") [Full Version]",
+    "Artist": "Akano",
+    "Album": "Kamado Tanjirou no Uta (From \"Demon Slayer: Kimetsu no Yaiba\") [Full Version]",
+    "Duration": "05:29",
+    "Thumbnail": "https://resources.tidal.com/images/07e16f18/2aac/4a3e/82f5/e39c0c0325f0/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=QnkqCv0dZTk"
+  },
+  {
+    "ID": "21985008",
+    "Title": "Doing Time",
+    "Artist": "Avenged Sevenfold",
+    "Album": "Hail to the King",
+    "Duration": "03:26",
+    "Thumbnail": "https://resources.tidal.com/images/4a5624f9/66f5/4dd4/87ff/ca9d69814b47/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=DelhLppPSxY"
+  },
+  {
+    "ID": "233788675",
+    "Title": "Spectre",
+    "Artist": "Alan Walker",
+    "Album": "Origins",
+    "Duration": "03:51",
+    "Thumbnail": "https://resources.tidal.com/images/186c407b/6218/4558/85e2/bf09d9e0e68e/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=qHDJSRlNhVs"
+  },
+  {
+    "ID": "240028945",
+    "Title": "The Wall Street Shuffle",
+    "Artist": "10cc",
+    "Album": "Sheet Music",
+    "Duration": "03:56",
+    "Thumbnail": "https://resources.tidal.com/images/8847f7f8/b4b5/4bae/b38c/dc2afdd47bf1/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=_ztCOLz8bbA"
+  },
+  {
+    "ID": "287258902",
+    "Title": "Level One",
+    "Artist": "Boris Brejcha",
+    "Album": "Level One",
+    "Duration": "07:50",
+    "Thumbnail": "https://resources.tidal.com/images/b4bba28c/d2bc/4626/a382/1823eab858ce/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Wx3p_oepEY8"
+  },
+  {
+    "ID": "288765818",
+    "Title": "Mamma Mia",
+    "Artist": "Grše",
+    "Album": "Mamma Mia",
+    "Duration": "02:43",
+    "Thumbnail": "https://resources.tidal.com/images/771551f7/9ee7/45a4/8b6e/7346964b2802/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=QcRbyU6_qB4"
+  },
+  {
+    "ID": "35096244",
+    "Title": "No Reply at All ( Remaster)",
+    "Artist": "Genesis",
+    "Album": "Abacab (2007 Remaster)",
+    "Duration": "04:34",
+    "Thumbnail": "https://resources.tidal.com/images/97abbfe7/4e1a/4e95/95f3/d7eabc7e1176/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=M2WWftDV1oo"
+  },
+  {
+    "ID": "36076664",
+    "Title": "Hacer El Amor Con Otro",
+    "Artist": "Alejandra Guzmán",
+    "Album": "12 Favoritas",
+    "Duration": "04:42",
+    "Thumbnail": "https://resources.tidal.com/images/61134e8b/7108/4411/aa4a/5d645bd96065/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=uLWqFnA_XgM"
+  },
+  {
+    "ID": "47939700",
+    "Title": "Astor Piazzolla: Libertango",
+    "Artist": "Georges Bizet, Astor Piazzolla, Szczecin Philharmonic Orchestra, Klaudiusz Baran, Łukasz Kuropaczewski",
+    "Album": "Bizet: Carmen - Rodrigo: Concierto de Aranjuez - Piazzolla: Tango",
+    "Duration": "03:15",
+    "Thumbnail": "https://resources.tidal.com/images/668552d1/c320/433b/9658/29d4ff481a57/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=1x4B0yzKliQ"
+  },
+  {
+    "ID": "55130742",
+    "Title": "One After ",
+    "Artist": "The Beatles",
+    "Album": "Let It Be (Remastered)",
+    "Duration": "02:53",
+    "Thumbnail": "https://resources.tidal.com/images/dcc6147b/9ba2/4045/9d67/76673fb6059a/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=QDYfEBY9NM4"
+  },
+  {
+    "ID": "591450",
+    "Title": "Route ",
+    "Artist": "Chuck Berry",
+    "Album": "Blues",
+    "Duration": "02:45",
+    "Thumbnail": "https://resources.tidal.com/images/46cbbf6a/77a8/4890/9657/f2467644db23/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=11TyAd2fkho"
+  },
+  {
+    "ID": "93437389",
+    "Title": "Sweet Little Sixteen",
+    "Artist": "Chuck Berry",
+    "Album": "Chuck Berry Twist",
+    "Duration": "03:01",
+    "Thumbnail": "https://resources.tidal.com/images/dbdabb27/6c70/4c0f/a09b/70930b6f735d/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=ZLV4NGpoy_E"
+  },
+  {
+    "ID": "136034514",
+    "Title": "Top Texas Blues Backing Track in D",
+    "Artist": "Backing Tracks Blues",
+    "Album": "Blues Guitar Backing Tracks",
+    "Duration": "10:15",
+    "Thumbnail": "https://resources.tidal.com/images/fed2d3cd/54c2/48f6/a9ee/e148c9a1ffbf/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=KJcs-j2ju5M"
+  },
+  {
+    "ID": "1399043",
+    "Title": "Popurri Juan Gabriel Medley",
+    "Artist": "Pandora",
+    "Album": "Solo Lo Mejor - 20 Exitos",
+    "Duration": "04:56",
+    "Thumbnail": "https://resources.tidal.com/images/2436c521/c3fa/4240/8e01/097ce633a677/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=40P1JVCO17c"
+  },
+  {
+    "ID": "162907792",
+    "Title": "Пыяла",
+    "Artist": "АИГЕЛ",
+    "Album": "Пыяла",
+    "Duration": "03:30",
+    "Thumbnail": "https://resources.tidal.com/images/7ad0273e/4eff/429f/8154/f8166a7dfe8f/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=tE_7HeBZgYE"
+  },
+  {
+    "ID": "201270110",
+    "Title": "Top Gaming Tracks, ",
+    "Artist": "Study Fruits Music",
+    "Album": "Study Fruits Mix, Vol. 1",
+    "Duration": "00:31",
+    "Thumbnail": "https://resources.tidal.com/images/38319fde/cf63/4519/b0a8/489adee86dbe/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=CLeZyIID9Bo"
+  },
+  {
+    "ID": "203443203",
+    "Title": "Top Gaming Tracks, ",
+    "Artist": "Study Fruits Music",
+    "Album": "Study Fruits Mix, Vol. 1.1",
+    "Duration": "00:31",
+    "Thumbnail": "https://resources.tidal.com/images/d0e9fdec/125f/4931/a0ad/b8d3ab19d2ee/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=4xDzrJKXOOY"
+  },
+  {
+    "ID": "203443205",
+    "Title": "Top Gaming Tracks, ",
+    "Artist": "Study Fruits Music",
+    "Album": "Study Fruits Mix, Vol. 1.1",
+    "Duration": "00:31",
+    "Thumbnail": "https://resources.tidal.com/images/d0e9fdec/125f/4931/a0ad/b8d3ab19d2ee/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=4xDzrJKXOOY"
+  },
+  {
+    "ID": "203443206",
+    "Title": "Top Gaming Tracks, ",
+    "Artist": "Study Fruits Music",
+    "Album": "Study Fruits Mix, Vol. 1.1",
+    "Duration": "00:31",
+    "Thumbnail": "https://resources.tidal.com/images/d0e9fdec/125f/4931/a0ad/b8d3ab19d2ee/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=4xDzrJKXOOY"
+  },
+  {
+    "ID": "203443208",
+    "Title": "Top Gaming Tracks, ",
+    "Artist": "Study Fruits Music",
+    "Album": "Study Fruits Mix, Vol. 1.1",
+    "Duration": "00:31",
+    "Thumbnail": "https://resources.tidal.com/images/d0e9fdec/125f/4931/a0ad/b8d3ab19d2ee/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=4xDzrJKXOOY"
+  },
+  {
+    "ID": "234390035",
+    "Title": "BUBBEL PÅ BALKONGEN",
+    "Artist": "Elov & Beny, Sofie Svensson & Dom Där",
+    "Album": "BUBBEL PÅ BALKONGEN",
+    "Duration": "02:46",
+    "Thumbnail": "https://resources.tidal.com/images/752a7d5e/59cf/4f28/91eb/ea45122b83c3/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=IIkDBvpz-40"
+  },
+  {
+    "ID": "281461482",
+    "Title": "WONDERLAND",
+    "Artist": "Blackie",
+    "Album": "WONDERLAND",
+    "Duration": "02:21",
+    "Thumbnail": "https://resources.tidal.com/images/4524ed79/6b43/4be5/9ab1/967e958ca7a0/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=6SsJLnX6_Ek"
+  },
+  {
+    "ID": "2918511",
+    "Title": "Good Enough",
+    "Artist": "Van Halen",
+    "Album": "5150",
+    "Duration": "04:03",
+    "Thumbnail": "https://resources.tidal.com/images/64975628/4ae6/4b3f/ab70/64d8ecf3349e/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=WlqQOpiosJg"
+  },
+  {
+    "ID": "380890265",
+    "Title": "Trigger Warning",
+    "Artist": "Falling In Reverse",
+    "Album": "Popular Monster",
+    "Duration": "02:22",
+    "Thumbnail": "https://resources.tidal.com/images/22cf670e/5807/4e58/ac78/4f08854e14d2/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=ybmwImclRBo"
+  },
+  {
+    "ID": "441821367",
+    "Title": "오솔길 Path",
+    "Artist": "Jokers",
+    "Album": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
+    "Duration": "03:42",
+    "Thumbnail": "https://resources.tidal.com/images/e9e6bf7e/9d45/45e4/b0e8/c5fad3af1b46/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=llk7sEqIXd0"
+  },
+  {
+    "ID": "45686961",
+    "Title": "Black and Gold",
+    "Artist": "Pop Tracks, Top 40, Top Hit Music Charts",
+    "Album": "Ultimate Noughties",
+    "Duration": "04:54",
+    "Thumbnail": "https://resources.tidal.com/images/765990ad/b3ac/4ab4/a5b8/3e8481cae949/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Ukyd5pBfJjM"
+  },
+  {
+    "ID": "47218425",
+    "Title": "Cheerleader",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "02:58",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=jGflUbPQfW8"
+  },
+  {
+    "ID": "4734238",
+    "Title": "Chopin: Ballade No.  in F Minor, Op. ",
+    "Artist": "Krystian Zimerman",
+    "Album": "Chopin: Ballades; Barcarolle; Fantaisie",
+    "Duration": "11:59",
+    "Thumbnail": "https://resources.tidal.com/images/a6775816/bdfe/4469/9c8d/c021eaab3fd4/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=mxx_WcjV5U8"
+  },
+  {
+    "ID": "53037542",
+    "Title": "多遠都要在一起",
+    "Artist": "G.E.M.",
+    "Album": "新的心跳",
+    "Duration": "03:37",
+    "Thumbnail": "https://resources.tidal.com/images/ce08263a/b24b/4e3e/b3c7/d2dbf7588d68/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=vDR-e3W6ARc"
+  },
+  {
+    "ID": "75599910",
+    "Title": "Piano Sonata No.  in A Major, K. : III. Alla turca",
+    "Artist": "Vadim Sakharov",
+    "Album": "Essential Mozart",
+    "Duration": "04:19",
+    "Thumbnail": "https://resources.tidal.com/images/5fe4fb85/5b36/4a63/beb4/1549299c06ea/1280x1280.jpg",
+    "youtube_url": null
+  },
+  {
+    "ID": "7649990",
+    "Title": "Mozart – Quartet in G Major, Op. K. I. Presto",
+    "Artist": "101 Classical Music Masterpieces",
+    "Album": "101 Classical Music Masterpieces - Best Classical Music and Classical Songs",
+    "Duration": "04:00",
+    "Thumbnail": "https://resources.tidal.com/images/e14761c2/da8e/454e/9ff7/28941a5aff2c/1280x1280.jpg",
+    "youtube_url": null
+  },
+  {
+    "ID": "77701229",
+    "Title": "I Had The Craziest Dream",
+    "Artist": "Kenny Dorham",
+    "Album": "Quiet Kenny [Rudy Van Gelder Remaster]",
+    "Duration": "04:40",
+    "Thumbnail": "https://resources.tidal.com/images/07e43488/7147/46c6/877e/6a761888b53c/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=e9GTxIc7Wzg"
+  },
+  {
+    "ID": "136274915",
+    "Title": "Top Funk for Drummers -  bpm (click)",
+    "Artist": "Drumless Backing Tracks",
+    "Album": "Drumless Funk",
+    "Duration": "06:26",
+    "Thumbnail": "https://resources.tidal.com/images/4e15b6e2/6a73/437c/bede/a661c2dad250/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=jDslrfHbm4M"
+  },
+  {
+    "ID": "161483072",
+    "Title": "Here Come the Grannies!",
+    "Artist": "Bluey, Joff Bush",
+    "Album": "Bluey the Album (Music from the Original TV Series)",
+    "Duration": "02:24",
+    "Thumbnail": "https://resources.tidal.com/images/63848d38/5b9e/4afc/86c6/90a275344fee/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=NdogKGO406Q"
+  },
+  {
+    "ID": "200341042",
+    "Title": "Top Gaming Tracks, ",
+    "Artist": "Lounge Fruits Music",
+    "Album": "Lounge Deep House Chill Out Music: Lounge Fruits Music",
+    "Duration": "00:31",
+    "Thumbnail": "https://resources.tidal.com/images/f11379ed/957e/4483/a5a9/fbfebee4cc66/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=uD8ZjrHxP3Q"
+  },
+  {
+    "ID": "217196217",
+    "Title": "Sestrička z Kramárov",
+    "Artist": "Elán",
+    "Album": "Legenda 3",
+    "Duration": "03:58",
+    "Thumbnail": "https://resources.tidal.com/images/03c8e76e/5f7c/4654/9dc8/826cee8fb4d5/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=D4WkemAR4Jc"
+  },
+  {
+    "ID": "229400431",
+    "Title": "Symphony No.  in C-Sharp Minor, Dritte Abteilung: IV. Adagietto. Sehr langsam",
+    "Artist": "Berliner Philharmoniker, Gustavo Dudamel",
+    "Album": "Mahler: Symphony No. 5",
+    "Duration": "09:36",
+    "Thumbnail": "https://resources.tidal.com/images/7c7dc53e/dd6a/495f/a32f/711b0ef6fd57/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=5fgGCDVDtnQ"
+  },
+  {
+    "ID": "235053469",
+    "Title": "По барам",
+    "Artist": "ANNA ASTI",
+    "Album": "Феникс",
+    "Duration": "03:58",
+    "Thumbnail": "https://resources.tidal.com/images/19b3292d/d657/4825/ab6c/feb8d5d12f26/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Cf2ASJCa_Iw"
+  },
+  {
+    "ID": "337502817",
+    "Title": "一路向北",
+    "Artist": "周杰倫",
+    "Album": "11月的蕭邦",
+    "Duration": "04:54",
+    "Thumbnail": "https://resources.tidal.com/images/eecb1621/b61f/469a/b8f6/66f08c5dc923/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=L229QDxDakU"
+  },
+  {
+    "ID": "35619929",
+    "Title": "Like a Drum (In the Style of Guy Sebastian) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "Like a Drum (In the Style of Guy Sebastian) [Karaoke Version] - Single",
+    "Duration": "03:03",
+    "Thumbnail": "https://resources.tidal.com/images/ebfda2b1/952a/4b90/9bcc/4fa2f6ceb931/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=36tWsrT8IOg"
+  },
+  {
+    "ID": "35620973",
+    "Title": "Look Right Through (Mk Remix) [In the Style of Storm Queen] [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "Look Right Through (Mk Remix) [In the Style of Storm Queen] [Karaoke Version] - Single",
+    "Duration": "02:30",
+    "Thumbnail": "https://resources.tidal.com/images/2e34c05b/e014/430a/b06b/aacbc17449c7/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=REJaxbb7tG0"
+  },
+  {
+    "ID": "35622016",
+    "Title": "Paranoid (In the Style of Ty Dolla Sign & B.O.B) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "Paranoid (In the Style of Ty Dolla Sign & B.O.B) [Karaoke Version] - Single",
+    "Duration": "03:16",
+    "Thumbnail": "https://resources.tidal.com/images/99a8e05e/0f0f/4fd1/9736/37f7113aa1e1/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=H8zLvSAuGaE"
+  },
+  {
+    "ID": "359574830",
+    "Title": "Rosehip",
+    "Artist": "lst drm, Lola",
+    "Album": "Rosehip",
+    "Duration": "01:50",
+    "Thumbnail": "https://resources.tidal.com/images/06dd295e/130c/4834/832c/ae6da92a1fea/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=LLoe9yowSTk"
+  },
+  {
+    "ID": "384984313",
+    "Title": "嘉賓",
+    "Artist": "張遠",
+    "Album": "嘉賓",
+    "Duration": "05:34",
+    "Thumbnail": "https://resources.tidal.com/images/6ed5bc59/88ae/4c40/b593/1a76ba8c3363/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=jPzkNvWOcGc"
+  },
+  {
+    "ID": "413159993",
+    "Title": "Duél",
+    "Artist": "Jinjer",
+    "Album": "Duél",
+    "Duration": "04:48",
+    "Thumbnail": "https://resources.tidal.com/images/cb3ed24e/b0db/4e95/bd11/fd0da3921024/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=hEt3MajR0cU"
+  },
+  {
+    "ID": "413265404",
+    "Title": "Stranger In Moscow",
+    "Artist": "Santana",
+    "Album": "Sentient",
+    "Duration": "05:31",
+    "Thumbnail": "https://resources.tidal.com/images/3827f043/b4e2/4621/8b05/b565e24da1ab/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=anc-_VaysTg"
+  },
+  {
+    "ID": "416656280",
+    "Title": "Bonus and Live Tracks - Flat Top (Live at the Aladdin Theatre, Las Vegas)",
+    "Artist": "The Goo Goo Dolls",
+    "Album": "A Boy Named Goo (30th Anniversary Deluxe Edition)",
+    "Duration": "05:20",
+    "Thumbnail": "https://resources.tidal.com/images/85a2c8a4/fde4/4ecb/a932/4c68944dabde/1280x1280.jpg",
+    "youtube_url": null
+  },
+  {
+    "ID": "428701141",
+    "Title": "Russian Grizzly In America",
+    "Artist": "Slaughter to Prevail",
+    "Album": "Russian Grizzly In America",
+    "Duration": "04:14",
+    "Thumbnail": "https://resources.tidal.com/images/91db5fd6/4fa0/43f4/9f4a/5c4d5b8ac788/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=QrpI-1TmOqM"
+  },
+  {
+    "ID": "47218422",
+    "Title": "Firestone",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "04:31",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=MfsqfHmE0iQ"
+  },
+  {
+    "ID": "47218445",
+    "Title": "Crazy in Love ( Remix)",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:45",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Vv-N-c4KQxo"
+  },
+  {
+    "ID": "7649991",
+    "Title": "Mozart – Quartet in G Major, Op. K. II. Adagio",
+    "Artist": "101 Classical Music Masterpieces",
+    "Album": "101 Classical Music Masterpieces - Best Classical Music and Classical Songs",
+    "Duration": "04:59",
+    "Thumbnail": "https://resources.tidal.com/images/e14761c2/da8e/454e/9ff7/28941a5aff2c/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Jqv31m3C4iQ"
+  },
+  {
+    "ID": "93724711",
+    "Title": "J.S. Bach: Concerto for  Violins in D Minor, BWV : I. Vivace",
+    "Artist": "Hilary Hahn, Margaret Batjer, Los Angeles Chamber Orchestra, Jeffrey Kahane",
+    "Album": "J.S.Bach: Violin Concertos",
+    "Duration": "03:14",
+    "Thumbnail": "https://resources.tidal.com/images/41d39d94/ab16/4e57/8407/d3816a43de74/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=MIeMQpFLbrg"
+  },
+  {
+    "ID": "136271241",
+    "Title": "- Top Backing Track | Slow Bluesy Rock | No Drum w Guitar Solo",
+    "Artist": "Drumless Backing Tracks",
+    "Album": "Drumless Blues - shuffle swing - Minus Drums Backing Tacks",
+    "Duration": "06:00",
+    "Thumbnail": "https://resources.tidal.com/images/6bc5b06e/0a3b/4984/a3a5/21abcdc9e128/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=orDD5hRYG-c"
+  },
+  {
+    "ID": "156255687",
+    "Title": "Shuffle Blues Top Guitar Backing Track in E |  BPm",
+    "Artist": "Backing Tracks Blues",
+    "Album": "Blues Guitar Backing Tracks in E",
+    "Duration": "06:04",
+    "Thumbnail": "https://resources.tidal.com/images/ac892aa4/5cff/4fb4/8290/7a9e1597e07b/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=--CT0cLVZhw"
+  },
+  {
+    "ID": "196441348",
+    "Title": "The Train Song",
+    "Artist": "Blippi",
+    "Album": "Blippi Essentials",
+    "Duration": "03:27",
+    "Thumbnail": "https://resources.tidal.com/images/9bcfa90d/d8c2/437e/87fb/d822079cc84d/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=q4tqI95ij2g"
+  },
+  {
+    "ID": "256663723",
+    "Title": "",
+    "Artist": "Louis Villain, Pezet",
+    "Album": "Maestro",
+    "Duration": "02:42",
+    "Thumbnail": "https://resources.tidal.com/images/62744bc6/d56f/4467/b7bc/5010e6b592e8/1280x1280.jpg"
+  },
+  {
+    "ID": "259946066",
+    "Title": "BAD BLUES ROCK Guitar Backing Track A Penta Blues",
+    "Artist": "Top One Backing Tracks",
+    "Album": "BAD BLUES ROCK Guitar Backing Track A Penta Blues",
+    "Duration": "05:45",
+    "Thumbnail": "https://resources.tidal.com/images/b63a897c/4c73/471d/a092/db2a63ba1236/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=n-DiDZnePK0"
+  },
+  {
+    "ID": "283538504",
+    "Title": " Melodias, Op. : No. , Andante",
+    "Artist": "Camerata Atlântica, Ana Beatriz Manzanilla",
+    "Album": "Freitas Branco: 2 Melodias, Op. 5",
+    "Duration": "05:26",
+    "Thumbnail": "https://resources.tidal.com/images/699d3cf8/c641/45c2/b372/d3a9e04a1955/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=jcV0I8eMNBs"
+  },
+  {
+    "ID": "314858814",
+    "Title": "Lisek Łakomczuszek",
+    "Artist": "Śpiewające Brzdące",
+    "Album": "Hity dla dzieci",
+    "Duration": "01:41",
+    "Thumbnail": "https://resources.tidal.com/images/a5fdf2e3/b298/4c4b/ad25/39e55405a9a2/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=ct_4if6byN4"
+  },
+  {
+    "ID": "315612995",
+    "Title": "Neodym",
+    "Artist": "Nosowska, Błażej Król",
+    "Album": "Neodym",
+    "Duration": "04:02",
+    "Thumbnail": "https://resources.tidal.com/images/ac36295d/198e/4d53/8d4e/69fb5f84b0d5/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=QQIJu7Ornq4"
+  },
+  {
+    "ID": "352738465",
+    "Title": "Alarm Clock",
+    "Artist": "Sheryl Crow",
+    "Album": "Evolution (Deluxe)",
+    "Duration": "02:55",
+    "Thumbnail": "https://resources.tidal.com/images/b323f824/256d/4139/b325/cfd237cc0385/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=L8E7RzYWhqs"
+  },
+  {
+    "ID": "35471866",
+    "Title": "Best Day of My Life (In the Style of American Authors) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "Best Day of My Life (In the Style of American Authors) [Karaoke Version] - Single",
+    "Duration": "03:16",
+    "Thumbnail": "https://resources.tidal.com/images/e3d9e4f2/8929/448a/9018/2924a666152e/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=g5jsAOWQxj4"
+  },
+  {
+    "ID": "35622927",
+    "Title": "Cold One (In the Style of Eric Church) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "Cold One (In the Style of Eric Church) [Karaoke Version] - Single",
+    "Duration": "03:23",
+    "Thumbnail": "https://resources.tidal.com/images/e515b7c5/5acb/4420/a8b0/3e3dc160db4d/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=p1WmjJPaO9c"
+  },
+  {
+    "ID": "362389733",
+    "Title": "Sibelius: Violin Concerto in D Minor, Op. : III. Allegro, ma non tanto",
+    "Artist": "Janine Jansen, Oslo Philharmonic Orchestra, Klaus Mäkelä",
+    "Album": "Sibelius: Violin Concerto in D Minor, Op. 47: III. Allegro, ma non tanto",
+    "Duration": "07:25",
+    "Thumbnail": "https://resources.tidal.com/images/b459903a/911e/4b95/b15f/d1dab45b7a6d/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=X1EFXYF4N-0"
+  },
+  {
+    "ID": "368731004",
+    "Title": "Cello Sonata No.  in F Major, Op.  No. : III. Rondo. Allegro vivace",
+    "Artist": "Gabriel Schwabe, Nicholas Rimmer",
+    "Album": "Beethoven: Complete Works for Cello & Piano, Vol. 1",
+    "Duration": "07:01",
+    "Thumbnail": "https://resources.tidal.com/images/97a16f7d/82df/456d/bf60/be447cf33f7d/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=X9HQFmvwOxM"
+  },
+  {
+    "ID": "397980080",
+    "Title": "Bestellt",
+    "Artist": "Bummelkasten",
+    "Album": "Irgendwas Bestimmtes",
+    "Duration": "02:54",
+    "Thumbnail": "https://resources.tidal.com/images/23274972/9312/4156/854d/0fd57480fdbe/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=a_bUgATsD1w"
+  },
+  {
+    "ID": "398311665",
+    "Title": "Ode To Joyful",
+    "Artist": "Jon Batiste",
+    "Album": "Beethoven Blues",
+    "Duration": "02:06",
+    "Thumbnail": "https://resources.tidal.com/images/d798355e/c213/49e4/b501/27ab499291dd/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=X-WsVGj6sic"
+    },
+    {
+    "ID": "400287845",
+    "Title": "Guitar & Bass Backing Tracks, Vol.  - Street Funky (Bass Version, Key 'Em)",
+    "Artist": "Top One Backing Tracks",
+    "Album": "Guitar & Bass Backing Tracks, Vol. 8",
+    "Duration": "05:27",
+    "Thumbnail": "https://resources.tidal.com/images/b705c76c/267e/464a/9e25/5f1ce5b4cf27/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Uuzvc1tXqDY"
+  },
+  {
+    "ID": "442368503",
+    "Title": "Pół na pół",
+    "Artist": "Mrozu",
+    "Album": "Pół na pół",
+    "Duration": "03:22",
+    "Thumbnail": "https://resources.tidal.com/images/557a6f25/fc03/43eb/9cf1/0f32747584a9/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=i1ii4_SUgqs"
+  },
+  {
+    "ID": "47218424",
+    "Title": "Heartbeat Song",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:20",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Im_rdbPWXUI"
+  },
+  {
+    "ID": "47218431",
+    "Title": "G.D.F.R.",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:08",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=UbYkv9wpvP0"
+  },
+  {
+    "ID": "67817703",
+    "Title": "Piano Puzzlers: Havenu Shalom Aleichem",
+    "Artist": "Carlo Grante",
+    "Album": "Adolphe: Piano Music",
+    "Duration": "01:51",
+    "Thumbnail": "https://resources.tidal.com/images/0affed33/e19e/4385/a4c6/91d6c477a51b/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Nu1UG-YaNwA"
+  },
+  {
+    "ID": "128471443",
+    "Title": "Claire De Lune - Debussy - Classical Music for Relaxation - Classical Piano",
+    "Artist": "Classical Music For Relaxation, Relaxing Classical Music, Classical Piano",
+    "Album": "Classical Music For Relaxation: Relaxing Classical Piano For Studying Music, Reading, Focus, Concentration, Spa Music, Yoga Music, Sleep Music, Massage Music, Stress Relief, Anxiety, Office Music Playlist",
+    "Duration": "03:05",
+    "Thumbnail": "https://resources.tidal.com/images/825c94d3/c773/4f83/8186/b1b86833d7da/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=szWX1HhMZvI"
+  },
+  {
+    "ID": "136271240",
+    "Title": "- Top Backing Track | Slow Bluesy Rock | No Drums  click & guitar Solo",
+    "Artist": "Drumless Backing Tracks",
+    "Album": "Drumless Blues - shuffle swing - Minus Drums Backing Tacks",
+    "Duration": "06:02",
+    "Thumbnail": "https://resources.tidal.com/images/6bc5b06e/0a3b/4984/a3a5/21abcdc9e128/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=W9aS-M96SgM"
+  },
+  {
+    "ID": "156255686",
+    "Title": "Top Blues Sexy Groove Jam in E",
+    "Artist": "Backing Tracks Blues",
+    "Album": "Blues Guitar Backing Tracks in E",
+    "Duration": "08:55",
+    "Thumbnail": "https://resources.tidal.com/images/ac892aa4/5cff/4fb4/8290/7a9e1597e07b/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=IhGsX03lV_I"
+  },
+  {
+    "ID": "161180479",
+    "Title": "Trance  Run  ( High Energy Workout Tracks) - Overpower",
+    "Artist": "Viciouz Zoo, Top 100 EDM Workout DJs",
+    "Album": "Trance 2 Run 2020 (20 High Energy Workout Tracks)",
+    "Duration": "05:20",
+    "Thumbnail": "https://resources.tidal.com/images/55d8e8b9/97fa/4358/9757/76ce4ccaeb53/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=3SOqPwsrVZE"
+  },
+  {
+    "ID": "161311603",
+    "Title": "Night Chill Neo Soul Guitar Backing Track G minor  bpm",
+    "Artist": "Top One Backing Tracks",
+    "Album": "Top One Guitar Blues & Rock Backing Tracks, Vol. 17",
+    "Duration": "10:39",
+    "Thumbnail": "https://resources.tidal.com/images/26e0534b/0fd9/42d0/b5b1/6381080a6aeb/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=FheGTKoUdAQ"
+  },
+  {
+    "ID": "259946372",
+    "Title": "Top Rock n Roll Blues |  bpm",
+    "Artist": "Drumless Backing Tracks",
+    "Album": "Drum Backing Tracks Collection | Christmas December Limited Offer",
+    "Duration": "04:27",
+    "Thumbnail": "https://resources.tidal.com/images/66c6bf4f/2899/46df/b254/a8eb46e5df35/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=8hGDsW4chn0"
+  },
+  {
+    "ID": "259946374",
+    "Title": "Top Shuffle Blues | Drumless  bpm",
+    "Artist": "Drumless Backing Tracks",
+    "Album": "Drum Backing Tracks Collection | Christmas December Limited Offer",
+    "Duration": "06:02",
+    "Thumbnail": "https://resources.tidal.com/images/66c6bf4f/2899/46df/b254/a8eb46e5df35/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=RhBl85uNigU"
+  },
+  {
+    "ID": "284282819",
+    "Title": "Love on Top (Acoustic Instrumental)",
+    "Artist": "Sam Backing Tracks",
+    "Album": "Guitar Instrumentals, Vol. 9",
+    "Duration": "03:03",
+    "Thumbnail": "https://resources.tidal.com/images/612df38a/9bf9/4617/95b2/0c410d5448be/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=mRCzFnV6DPE"
+  },
+  {
+    "ID": "35470991",
+    "Title": "Doses & Mimosas (In the Style of Cherub) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "Doses & Mimosas (In the Style of Cherub) [Karaoke Version] - Single",
+    "Duration": "05:36",
+    "Thumbnail": "https://resources.tidal.com/images/96fd0af4/94c5/4d44/b619/c7cdc0b08cf8/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Qo9iWYE9y2w"
+  },
+  {
+    "ID": "35621080",
+    "Title": "Take It out on Me (In the Style of Florida Georgia Line) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "Take It out on Me (In the Style of Florida Georgia Line) [Karaoke Version] - Single",
+    "Duration": "03:28",
+    "Thumbnail": "https://resources.tidal.com/images/39a5e980/2718/4963/842f/6d03dcf9e878/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=SkiqEjIh-Lk"
+  },
+  {
+    "ID": "42886790",
+    "Title": "Revive (Say Something)",
+    "Artist": "Pop Tracks, Todays Hits, Top 40",
+    "Album": "Fresh Hits",
+    "Duration": "03:37",
+    "Thumbnail": "https://resources.tidal.com/images/c85ba447/3a42/4a19/aceb/438f2ed57990/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Ki4EHQvOlrw"
+  },
+  {
+    "ID": "45755017",
+    "Title": "Love Me Like You Do",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "04:08",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=E1FytLjbmiM"
+  },
+  {
+    "ID": "45755028",
+    "Title": "Bang Bang",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:21",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=SlPhMPnQ58k"
+  },
+  {
+    "ID": "46305145",
+    "Title": "All About That Bass",
+    "Artist": "Pop Tracks, Todays Hits, Top 40 DJ's",
+    "Album": "Top Pop Tracks",
+    "Duration": "03:10",
+    "Thumbnail": "https://resources.tidal.com/images/18ee3326/c448/428a/adb2/23a3ae4a2a55/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=8785aJO2xSs"
+  },
+  {
+    "ID": "47218426",
+    "Title": "Energy",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "02:58",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=b-bK2Vn3D38"
+  },
+  {
+    "ID": "47218432",
+    "Title": "Style",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:50",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=z_y0-YuZr0A"
+  },
+  {
+    "ID": "47218435",
+    "Title": "I Know You",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "04:57",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=b-bK2Vn3D38"
+  },
+  {
+    "ID": "47218448",
+    "Title": "Dear Future Husband",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:01",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=TxvsjTXDvhY"
+  },
+  {
+    "ID": "47218453",
+    "Title": "Cool Kids",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:56",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=PABpxJnCGjM"
+  },
+  {
+    "ID": "94286511",
+    "Title": "Incognet present you best pack for making modern, top charted EDM tracks. This pack inlcudes not just Big & Fat Kicks, it also have",
+    "Artist": "rkss",
+    "Album": "DJ Tools",
+    "Duration": "02:15",
+    "Thumbnail": "https://resources.tidal.com/images/e212613a/5f8c/48c4/8fe9/b7cd1b2e148c/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=25FW2aLUPqU"
+  },
+  {
+    "ID": "116210170",
+    "Title": "Funk Rock RHC Guitar Jamtrack  Bpm Key Am",
+    "Artist": "Top One Backing Tracks",
+    "Album": "Guitar & Bass Backing Tracks Vol. 12",
+    "Duration": "05:26",
+    "Thumbnail": "https://resources.tidal.com/images/51e4cb7e/6dd5/4ce6/9767/3471aff71018/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=kgO-rN7OISU"
+  },
+  {
+    "ID": "116549359",
+    "Title": "Cm Funk Rock Backing Track in C minor -  BPM Top Quality",
+    "Artist": "Guitar Backing Tracks",
+    "Album": "Pop Rock Backing Tracks 3 Minor Sad",
+    "Duration": "05:45",
+    "Thumbnail": "https://resources.tidal.com/images/1df3a77e/5939/4f1d/9df3/2b44386652c5/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=VxGLsSGnZNI"
+  },
+  {
+    "ID": "35620364",
+    "Title": "That Girl (In the Style of Jennifer Nettles) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "That Girl (In the Style of Jennifer Nettles) [Karaoke Version] - Single",
+    "Duration": "03:55",
+    "Thumbnail": "https://resources.tidal.com/images/e1340fda/37d4/4b5c/8b86/74ebf9e0298b/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=r527H_lG4zo"
+  },
+  {
+    "ID": "35620917",
+    "Title": "Not Giving Up (In the Style of the Saturdays) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "Not Giving Up (In the Style of the Saturdays) [Karaoke Version] - Single",
+    "Duration": "03:09",
+    "Thumbnail": "https://resources.tidal.com/images/16a1cf58/cc61/4b04/aba9/47bba7461cdf/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=5lxZqzdA5U4"
+  },
+  {
+    "ID": "35621305",
+    "Title": "Wake up Lovin' You (In the Style of Craig Morgan) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "Wake up Lovin' You (In the Style of Craig Morgan) [Karaoke Version] - Single",
+    "Duration": "03:23",
+    "Thumbnail": "https://resources.tidal.com/images/009b7e54/bc63/48e4/a8a7/0d6d2874c282/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=P9ja4TrGAa0"
+  },
+  {
+    "ID": "35621505",
+    "Title": "Fever (In the Style of the Black Keys) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "Fever (In the Style of the Black Keys) [Karaoke Version] - Single",
+    "Duration": "04:04",
+    "Thumbnail": "https://resources.tidal.com/images/a4c39deb/4567/49a4/9ca9/c1cd47965b0e/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=O6yG-rL87q4"
+  },
+  {
+    "ID": "35622194",
+    "Title": "If U Got It (In the Style of Chris Malinchak) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "If U Got It (In the Style of Chris Malinchak) [Karaoke Version] - Single",
+    "Duration": "05:26",
+    "Thumbnail": "https://resources.tidal.com/images/714834d5/5dce/497e/bde4/3eaa48865e7a/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=d8Jb-Ng9jE4"
+  },
+  {
+    "ID": "35622462",
+    "Title": "G.U.Y. (In the Style of Lady Gaga) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "G.U.Y. (In the Style of Lady Gaga) [Karaoke Version] - Single",
+    "Duration": "03:34",
+    "Thumbnail": "https://resources.tidal.com/images/8791981e/6cba/4dc9/8947/93f6eebd3e72/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=9sVKwwSvvLw"
+  },
+  {
+    "ID": "35623227",
+    "Title": "Stay with Me (In the Style of Sam Smith) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "Stay with Me (In the Style of Sam Smith) [Karaoke Version] - Single",
+    "Duration": "02:55",
+    "Thumbnail": "https://resources.tidal.com/images/97798373/e3c8/4c3e/97f2/263eb802c38e/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=7C8034DlmIM"
+  },
+  {
+    "ID": "45686966",
+    "Title": "This Love",
+    "Artist": "Pop Tracks, Top 40, Top Hit Music Charts",
+    "Album": "Ultimate Noughties",
+    "Duration": "03:24",
+    "Thumbnail": "https://resources.tidal.com/images/765990ad/b3ac/4ab4/a5b8/3e8481cae949/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=tWNismXm5gI"
+  },
+  {
+    "ID": "45755026",
+    "Title": "Try Me",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:30",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=rY2P7lHolMw"
+  },
+  {
+    "ID": "47218423",
+    "Title": "Bloodstream",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "05:08",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Kkw9rqCCuQw"
+  },
+  {
+    "ID": "47218427",
+    "Title": "Ride Out",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:30",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=4thkBTFhjr8"
+  },
+  {
+    "ID": "47218428",
+    "Title": "Salted Wound",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "04:33",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=ppCYVaOmYvs"
+  },
+  {
+    "ID": "47218429",
+    "Title": "Teach Me",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "04:17",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=PABpxJnCGjM"
+  },
+  {
+    "ID": "47218433",
+    "Title": "Outlines",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:03",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=M2Il_h_a64s"
+  },
+  {
+    "ID": "47218434",
+    "Title": "Go Out",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "04:35",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=PABpxJnCGjM"
+  },
+  {
+    "ID": "47218443",
+    "Title": "Right Here, Right Now",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:40",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=BSkQGlz_eFQ"
+  },
+  {
+    "ID": "47218450",
+    "Title": "Fourfiveseconds",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:09",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=CjZi-iFcneU"
+  },
+  {
+    "ID": "47218452",
+    "Title": "Glory",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "04:32",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=X-yIEMduRXk"
+  },
+  {
+    "ID": "116549353",
+    "Title": "A#m Funk Rock Backing Track in A sharp (B flat) -  BPM Top Funky",
+    "Artist": "Guitar Backing Tracks",
+    "Album": "Pop Rock Backing Tracks 3 Minor Sad",
+    "Duration": "05:51",
+    "Thumbnail": "https://resources.tidal.com/images/1df3a77e/5939/4f1d/9df3/2b44386652c5/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Q7YVMkam5Ec"
+  },
+  {
+    "ID": "187102280",
+    "Title": "Moore Blues Guitar Backing Track A minor  bpm",
+    "Artist": "Top One Backing Tracks",
+    "Album": "Moore Blues Guitar Backing Track A minor 92 Bpm",
+    "Duration": "07:46",
+    "Thumbnail": "https://resources.tidal.com/images/1046dd0f/8f41/483e/8033/c77a81e512f4/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=RM_v33Hr1sw"
+  },
+  {
+    "ID": "206325225",
+    "Title": "A Shuffle Blues Guitar Backing Tracks | Top Groove  BPM",
+    "Artist": "Guitar Backing Tracks",
+    "Album": "Blues Guitar Jam Play Along: The Groove Machine",
+    "Duration": "10:13",
+    "Thumbnail": "https://resources.tidal.com/images/ccb28cfc/0138/4db9/9bbe/8c2b033c1c1f/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=JOixc40qAAE"
+  },
+  {
+    "ID": "297800945",
+    "Title": "Twisted Night Intense Hard Rock Guitar Jam in E Major | Top Shredding",
+    "Artist": "Heavy Metal Backing Tracks, Pier Gonella Jam",
+    "Album": "Heavy Metal Guitar Backing Tracks 7",
+    "Duration": "04:23",
+    "Thumbnail": "https://resources.tidal.com/images/81ceb600/d6dd/4b1d/a609/0a5a5a8e9bf7/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=YX_PY2cG74k"
+  },
+  {
+    "ID": "35620638",
+    "Title": "Sweeter Than Fiction (In the Style of Taylor Swift) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "Sweeter Than Fiction (In the Style of Taylor Swift) [Karaoke Version] - Single",
+    "Duration": "03:57",
+    "Thumbnail": "https://resources.tidal.com/images/6e3d1070/2aa8/4e87/b1dd/ed28d6536e4b/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=tJyN-73w6Js"
+  },
+  {
+    "ID": "45686960",
+    "Title": "Don't Cha",
+    "Artist": "Pop Tracks, Top 40, Top Hit Music Charts",
+    "Album": "Ultimate Noughties",
+    "Duration": "03:59",
+    "Thumbnail": "https://resources.tidal.com/images/765990ad/b3ac/4ab4/a5b8/3e8481cae949/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=ZN1BNRfTT_U"
+  },
+  {
+    "ID": "45686979",
+    "Title": "Call My Name",
+    "Artist": "Pop Tracks, Top 40, Top Hit Music Charts",
+    "Album": "Ultimate Noughties",
+    "Duration": "02:59",
+    "Thumbnail": "https://resources.tidal.com/images/765990ad/b3ac/4ab4/a5b8/3e8481cae949/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=m_XCsSXXI-E"
+  },
+  {
+    "ID": "45755019",
+    "Title": "Promesses",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "02:38",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=7N4fRY2AqXU"
+  },
+  {
+    "ID": "45755026",
+    "Title": "Try Me",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:30",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=J7p4bzqLvCw"
+  },
+  {
+    "ID": "46305153",
+    "Title": "Summertime Sadness",
+    "Artist": "Pop Tracks, Todays Hits, Top 40 DJ's",
+    "Album": "Top Pop Tracks",
+    "Duration": "03:38",
+    "Thumbnail": "https://resources.tidal.com/images/18ee3326/c448/428a/adb2/23a3ae4a2a55/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=TdrL3QxjyVw"
+  },
+  {
+    "ID": "47218430",
+    "Title": "I Want You to Know",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "04:00",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=3MIB1lqi55I"
+  },
+  {
+    "ID": "47218436",
+    "Title": "Only Human",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:36",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=1mkvG5gr6QU"
+  },
+  {
+    "ID": "47218437",
+    "Title": "King",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:32",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Ki4EHQvOlrw"
+  },
+  {
+    "ID": "47218438",
+    "Title": "Make Me Feel Better",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "04:16",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=TPzDxFVyTNU"
+  },
+  {
+    "ID": "47218439",
+    "Title": "Pay No Mind",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:48",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=P7QiHaRg-_Y"
+  },
+  {
+    "ID": "47218440",
+    "Title": "What Kind of Man",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:38",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=4GvK7B67onA"
+  },
+  {
+    "ID": "47218444",
+    "Title": "Run Run Run",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "04:31",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=lg69nhvySBI"
+  },
+  {
+    "ID": "47218446",
+    "Title": "Preach",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "04:02",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=ypTuUm12YFg"
+  },
+  {
+    "ID": "47218449",
+    "Title": "Hole in My Heart",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:03",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=9LkCQqe7xWE"
+  },
+  {
+    "ID": "47218451",
+    "Title": "Jealous",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:42",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=WLzI8MSfcMQ"
+  },
+  {
+    "ID": "116210168",
+    "Title": "John M Guitar Backing Track  Bpm Key D",
+    "Artist": "Top One Backing Tracks",
+    "Album": "Guitar & Bass Backing Tracks Vol. 12",
+    "Duration": "05:57",
+    "Thumbnail": "https://resources.tidal.com/images/51e4cb7e/6dd5/4ce6/9767/3471aff71018/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=38vNn-O1ivA"
+  },
+  {
+    "ID": "116549367",
+    "Title": "D#m Funk Rock Backing Track in D sharp (E flat) - top backing tracks playlist",
+    "Artist": "Guitar Backing Tracks",
+    "Album": "Pop Rock Backing Tracks 3 Minor Sad",
+    "Duration": "10:18",
+    "Thumbnail": "https://resources.tidal.com/images/1df3a77e/5939/4f1d/9df3/2b44386652c5/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=UcsenYzAmg0"
+  },
+  {
+    "ID": "116549368",
+    "Title": "D#m Funk Rock Backing Track in D sharp (E flat) - top backing tracks playlist",
+    "Artist": "Guitar Backing Tracks",
+    "Album": "Pop Rock Backing Tracks 3 Minor Sad",
+    "Duration": "05:50",
+    "Thumbnail": "https://resources.tidal.com/images/1df3a77e/5939/4f1d/9df3/2b44386652c5/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=UcsenYzAmg0"
+  },
+  {
+    "ID": "138625355",
+    "Title": "May Funk Blues Guitar Backing Track A minor  bpm",
+    "Artist": "Top One Backing Tracks",
+    "Album": "Guitar Backing Tracks, Vol. 14 (Rock Version)",
+    "Duration": "10:16",
+    "Thumbnail": "https://resources.tidal.com/images/f8e6bbf5/cfdf/4ead/8d1d/0b91a3fc09fe/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=ZZpNhfxpiP8"
+  },
+  {
+    "ID": "176813779",
+    "Title": "Spinning Music  (Best of Summer Running Tracks) - Solar",
+    "Artist": "Pulsar 7, Top 100 EDM Workout DJs",
+    "Album": "Spinning Music 2021 (Best of Summer Running Tracks)",
+    "Duration": "06:17",
+    "Thumbnail": "https://resources.tidal.com/images/76176bfd/72c8/4623/9e15/032fea68ad84/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=SAWiREuOuKk"
+  },
+  {
+    "ID": "225799290",
+    "Title": "Let the Hammer Fall! - Top Heavy Metal Jam (Em)",
+    "Artist": "Heavy Metal Backing Tracks",
+    "Album": "Heavy Metal Bible | Classic Hard Rock Metal style Guitar Backing tracks Jam, Vol. 4",
+    "Duration": "05:06",
+    "Thumbnail": "https://resources.tidal.com/images/b40db724/9887/45d4/a9a7/6012c2ef617f/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=SxMNKrpwju8"
+  },
+  {
+    "ID": "35622204",
+    "Title": "Won't Look Back (In the Style of Duke Dumont) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "Won't Look Back (In the Style of Duke Dumont) [Karaoke Version] - Single",
+    "Duration": "03:27",
+    "Thumbnail": "https://resources.tidal.com/images/f99110a5/34e0/44cf/a1e1/12c0f545af11/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=nWpRQCBMtR8"
+  },
+  {
+    "ID": "35622713",
+    "Title": "Giant in My Heart (In the Style of Kiesza) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "Giant in My Heart (In the Style of Kiesza) [Karaoke Version] - Single",
+    "Duration": "04:32",
+    "Thumbnail": "https://resources.tidal.com/images/18724aa1/3b8b/4cb0/a624/537d133cf299/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=zKGtmqhP_lk"
+  },
+  {
+    "ID": "35622931",
+    "Title": "Heaven Knows (In the Style of the Pretty Reckless) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "Heaven Knows (In the Style of the Pretty Reckless) [Karaoke Version] - Single",
+    "Duration": "03:47",
+    "Thumbnail": "https://resources.tidal.com/images/0dd5b109/a3b9/4c64/9bde/7792046d31ce/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Q8Ze5gKh6Fs"
+  },
+  {
+    "ID": "400287852",
+    "Title": "Guitar & Bass Backing Tracks, Vol.  - City Funky (Bass Version,  BPM, Key DM)",
+    "Artist": "Top One Backing Tracks",
+    "Album": "Guitar & Bass Backing Tracks, Vol. 8",
+    "Duration": "04:48",
+    "Thumbnail": "https://resources.tidal.com/images/b705c76c/267e/464a/9e25/5f1ce5b4cf27/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=FNcpT6iMMxU"
+  },
+  {
+    "ID": "43834552",
+    "Title": "We Are Young",
+    "Artist": "Pop Tracks, Top 40, Top 40 DJ's",
+    "Album": "Perfect Pop",
+    "Duration": "04:17",
+    "Thumbnail": "https://resources.tidal.com/images/d2061f5f/af6a/4ae4/8c89/b35ec5cb8170/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=fTKqtvXjkvo"
+  },
+  {
+    "ID": "45755018",
+    "Title": "I Don't Mind",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "04:13",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=X-yIEMduRXk"
+  },
+  {
+    "ID": "45755020",
+    "Title": "Only One",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "04:40",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=PABpxJnCGjM"
+  },
+  {
+    "ID": "45755022",
+    "Title": "Comeback",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:24",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Ix_XKlN4akY"
+  },
+  {
+    "ID": "45755023",
+    "Title": "Hearts on Fire",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "04:14",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=PABpxJnCGjM"
+  },
+  {
+    "ID": "45755030",
+    "Title": "Tell Her",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:25",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=smRwhc1ZVb4"
+  },
+  {
+    "ID": "45755042",
+    "Title": "Here for You",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:56",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=XTlk5l9Tox0"
+  },
+  {
+    "ID": "46305144",
+    "Title": "Ayo",
+    "Artist": "Pop Tracks, Todays Hits, Top 40 DJ's",
+    "Album": "Top Pop Tracks",
+    "Duration": "03:50",
+    "Thumbnail": "https://resources.tidal.com/images/18ee3326/c448/428a/adb2/23a3ae4a2a55/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=5qm8PH4xAss"
+  },
+  {
+    "ID": "47218441",
+    "Title": "Coyotes",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:31",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Ex2u_mRMTJE"
+  },
+  {
+    "ID": "62000395",
+    "Title": "Fake Your Way to the Top (Accompaniment Backing Tracks)",
+    "Artist": "Stage Stars",
+    "Album": "Dreamgirls: Accompaniments",
+    "Duration": "03:41",
+    "Thumbnail": "https://resources.tidal.com/images/3a16bf9c/124a/415c/b5e7/70b6fcc41783/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Kf2CELOKwXU"
+  },
+  {
+    "ID": "35620611",
+    "Title": "Free (In the Style of Rudimental & Emeli Sande) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "Free (In the Style of Rudimental & Emeli Sande) [Karaoke Version] - Single",
+    "Duration": "04:16",
+    "Thumbnail": "https://resources.tidal.com/images/632e48d4/7b38/4690/855e/ed1670d4ada2/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=m1ckFdkf8pM"
+  },
+  {
+    "ID": "35620636",
+    "Title": "Let It Go (In the Style of Demi Lovato) [Karaoke Version]",
+    "Artist": "Ameritz Top Tracks",
+    "Album": "Let It Go (In the Style of Demi Lovato) [Karaoke Version] - Single",
+    "Duration": "03:53",
+    "Thumbnail": "https://resources.tidal.com/images/f4136988/824b/485a/8cc2/998b50f3349e/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=1enflc905ME"
+  },
+  {
+    "ID": "42886793",
+    "Title": "Bitch I'm Madonna",
+    "Artist": "Pop Tracks, Todays Hits, Top 40",
+    "Album": "Fresh Hits",
+    "Duration": "03:48",
+    "Thumbnail": "https://resources.tidal.com/images/c85ba447/3a42/4a19/aceb/438f2ed57990/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=1KEXPfIzwDI"
+  },
+  {
+    "ID": "45686971",
+    "Title": "Dry Your Eyes",
+    "Artist": "Pop Tracks, Top 40, Top Hit Music Charts",
+    "Album": "Ultimate Noughties",
+    "Duration": "04:42",
+    "Thumbnail": "https://resources.tidal.com/images/765990ad/b3ac/4ab4/a5b8/3e8481cae949/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=xCeHRthB47k"
+  },
+  {
+    "ID": "45755024",
+    "Title": "Something Big",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "02:40",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=MNzI9ZrbdCg"
+  },
+  {
+    "ID": "45755025",
+    "Title": "Unmissable",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:40",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=-INbUTeQ9H4"
+  },
+  {
+    "ID": "45755029",
+    "Title": "L.A. Love (La La)",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:15",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=PABpxJnCGjM"
+  },
+  {
+    "ID": "45755031",
+    "Title": "You & I Forever",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:55",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=G72kWUZ0HrA"
+  },
+  {
+    "ID": "45755032",
+    "Title": "Miracles",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:54",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=SlPhMPnQ58k"
+  },
+  {
+    "ID": "45755033",
+    "Title": "Right Where You Are",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:14",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=smRwhc1ZVb4"
+  },
+  {
+    "ID": "45755034",
+    "Title": "Birthday",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "04:15",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=CLLpSmaof4E"
+  },
+  {
+    "ID": "45755036",
+    "Title": "Ugly Heart",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:19",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=JiDeN4h6eQk"
+  },
+  {
+    "ID": "45755037",
+    "Title": "Shut up and Dance",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:18",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=2quKLhMICYc"
+  },
+  {
+    "ID": "45755040",
+    "Title": "Break the Rules",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:30",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=Q0hcRJWRXpU"
+  },
+  {
+    "ID": "45755042",
+    "Title": "Here for You",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:56",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=XTlk5l9Tox0"
+  },
+  {
+    "ID": "45755046",
+    "Title": "Tonight We Live Forever",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:21",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=YHRvDo8rUoQ"
+  },
+  {
+    "ID": "45755049",
+    "Title": "No Type",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:21",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=PSZlMvc4CC8"
+  },
+  {
+    "ID": "45755052",
+    "Title": "Ready to Run",
+    "Artist": "Pop Tracks, Todays Hits, Top Hit Music Charts",
+    "Album": "Top Charts Pop",
+    "Duration": "03:17",
+    "Thumbnail": "https://resources.tidal.com/images/0cce0301/acbd/46c7/87cc/e4b90549a6dc/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=MNzI9ZrbdCg"
+  },
+  {
+    "ID": "46305144",
+    "Title": "Ayo",
+    "Artist": "Pop Tracks, Todays Hits, Top 40 DJ's",
+    "Album": "Top Pop Tracks",
+    "Duration": "03:50",
+    "Thumbnail": "https://resources.tidal.com/images/18ee3326/c448/428a/adb2/23a3ae4a2a55/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=5qm8PH4xAss"
+  },
+  {
+    "ID": "47218447",
+    "Title": "Shots",
+    "Artist": "Top Hit Music Charts, Pop Tracks, Top 40",
+    "Album": "Top Hit Charts",
+    "Duration": "03:51",
+    "Thumbnail": "https://resources.tidal.com/images/4747012b/5af6/490d/bddf/8655f4a36e41/1280x1280.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=oO98yHBhFb0"
+  }
+]
